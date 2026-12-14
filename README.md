@@ -59,13 +59,13 @@ I enjoy experimenting with Python, understanding complex datasets, discovering m
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
+  
 </p>
 
 ### 🤖 Artificial Intelligence & Machine Learning
 
 <p>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
   <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white"/>
@@ -171,12 +171,6 @@ I'm focusing on building strong technical foundations and becoming capable of de
 - [ ] Prepare for a Summer 2028 AI/ML internship.
 
 ---
-
-## 👀 Profile Visitors
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SandipanByte&label=PROFILE+VIEWS&color=36BCF7&style=for-the-badge" alt="Profile Views"/>
-</p>
 
 ---
 
