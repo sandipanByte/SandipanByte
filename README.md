@@ -152,27 +152,6 @@ I'm particularly interested in projects that combine programming, mathematics, a
   <img src="https://github-profile-trophy.vercel.app/?username=SandipanByte&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" alt="GitHub Trophies"/>
 </p>
 
----
-
-## 🏁 2027 Goals & Roadmap
-
-I'm focusing on building strong technical foundations and becoming capable of developing meaningful AI-powered applications.
-
-- [ ] Maintain an 8.5–9.0+ SGPA.
-- [ ] Solve 250+ DSA problems.
-- [ ] Build 3 practical AI/ML projects.
-- [ ] Strengthen Python and SQL proficiency.
-- [ ] Master essential Machine Learning algorithms.
-- [ ] Improve mathematical and statistical foundations.
-- [ ] Learn FastAPI and Docker.
-- [ ] Deploy machine learning models.
-- [ ] Contribute to open-source projects.
-- [ ] Participate in hackathons and technical competitions.
-- [ ] Prepare for a Summer 2028 AI/ML internship.
-
----
-
----
 
 ## 🤝 Let's Connect
 
